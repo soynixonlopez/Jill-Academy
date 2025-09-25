@@ -1,0 +1,44 @@
+{
+  "rules": [
+    {
+      "name": "Arquitectura",
+      "content": "Usar Next.js 14 App Router con TypeScript. Server Components por defecto, Client Components solo si necesitan estado/efectos. Mantener estructura de carpetas como está definida en el README."
+    },
+    {
+      "name": "Estándares de código",
+      "content": "Todo en TypeScript. Validación de inputs con zod. ESLint + Prettier activos, no deshabilitar reglas sin justificación. Commits pequeños y descriptivos."
+    },
+    {
+      "name": "Seguridad",
+      "content": "No ejecutar código del alumno en el servidor. Python solo en Pyodide con Web Worker y timeout. Iframes con sandbox='allow-scripts'. Aplicar CSP estricta (solo Supabase, PostHog, Pyodide CDN y dominio propio)."
+    },
+    {
+      "name": "Rendimiento",
+      "content": "Lazy load para Pyodide y Monaco. Evitar cargar Sandpack/Monaco en páginas que no lo usen. Imágenes con next/image. Code splitting activado."
+    },
+    {
+      "name": "Accesibilidad",
+      "content": "Usar shadcn/ui y Radix con soporte ARIA. Navegación por teclado. Contraste adecuado en todos los componentes."
+    },
+    {
+      "name": "Supabase y RLS",
+      "content": "Usar @supabase/supabase-js con server client en API routes. Activar RLS con políticas owner-only (auth.uid()). No exponer claves privadas."
+    },
+    {
+      "name": "Contenido MDX",
+      "content": "Lecciones en /content con frontmatter. Usar componentes <Quiz/>, <Hint/>, <CodePlayground/>, <PyRunner/>. Mantener slugs únicos."
+    },
+    {
+      "name": "PWA",
+      "content": "Cachear solo contenido estático y archivos de Pyodide. Progreso sincronizado al reconectar, no cachear datos sensibles."
+    },
+    {
+      "name": "Analítica",
+      "content": "Integrar PostHog en cliente. Eventos: lesson_opened, code_run, submission_saved, lesson_completed."
+    },
+    {
+      "name": "DX",
+      "content": "Scripts npm: dev, build, start, lint, format. Documentar en README cómo crear nuevas lecciones. Usar pnpm."
+    }
+  ]
+}

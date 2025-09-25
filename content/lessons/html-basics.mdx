@@ -1,0 +1,124 @@
+---
+title: "Introducción a HTML"
+description: "Aprende los fundamentos de HTML y estructura de documentos web"
+duration: "45 min"
+level: "Principiante"
+---
+
+# Introducción a HTML
+
+HTML (HyperText Markup Language) es el lenguaje de marcado estándar para crear páginas web. Es la base de todo sitio web y te permite estructurar el contenido de manera semántica.
+
+## ¿Qué es HTML?
+
+HTML utiliza **etiquetas** (tags) para definir la estructura y el contenido de una página web. Cada etiqueta tiene un propósito específico y ayuda a los navegadores a entender cómo mostrar el contenido.
+
+<Hint title="💡 Concepto Clave">
+HTML es como el esqueleto de una página web. Define la estructura, pero no el estilo visual.
+</Hint>
+
+## Estructura Básica de un Documento HTML
+
+Todo documento HTML tiene una estructura básica:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mi Primera Página</title>
+</head>
+<body>
+    <h1>¡Hola Mundo!</h1>
+    <p>Esta es mi primera página web.</p>
+</body>
+</html>
+```
+
+### Elementos Principales:
+
+- `<!DOCTYPE html>`: Declara que es un documento HTML5
+- `<html>`: Elemento raíz que contiene todo el documento
+- `<head>`: Contiene metadatos (no visible en la página)
+- `<title>`: Título que aparece en la pestaña del navegador
+- `<body>`: Contiene todo el contenido visible
+
+## Etiquetas Fundamentales
+
+### Encabezados (Headings)
+Los encabezados van del `<h1>` al `<h6>`, siendo `<h1>` el más importante:
+
+```html
+<h1>Título Principal</h1>
+<h2>Subtítulo</h2>
+<h3>Sub-subtítulo</h3>
+```
+
+### Párrafos
+Para texto normal, usa la etiqueta `<p>`:
+
+```html
+<p>Este es un párrafo de texto.</p>
+<p>Este es otro párrafo.</p>
+```
+
+### Enlaces
+Los enlaces se crean con la etiqueta `<a>`:
+
+```html
+<a href="https://www.ejemplo.com">Visitar Ejemplo</a>
+```
+
+### Imágenes
+Para mostrar imágenes, usa la etiqueta `<img>`:
+
+```html
+<img src="imagen.jpg" alt="Descripción de la imagen">
+```
+
+## Tu Primera Página Web
+
+<CodePlayground 
+  html={`<!DOCTYPE html>
+<html>
+<head>
+    <title>Mi Primera Página</title>
+</head>
+<body>
+    <h1>¡Bienvenido a mi sitio web!</h1>
+    <p>Esta es mi primera página web creada con HTML.</p>
+    <h2>Sobre mí</h2>
+    <p>Me gusta aprender programación web.</p>
+    <a href="https://www.google.com">Buscar en Google</a>
+</body>
+</html>`}
+  title="Crea tu Primera Página Web"
+  taskDescription="Modifica el contenido de la página web con tu propia información. Cambia el título por tu nombre, modifica el contenido sobre ti, y agrega al menos 2 elementos HTML nuevos (como una lista o una imagen). Experimenta con diferentes etiquetas HTML."
+  difficulty="Fácil"
+  estimatedTime="15-20 min"
+/>
+
+    ## Pregunta de Repaso
+
+    <Quiz
+      question="¿Cuál es la etiqueta correcta para crear un párrafo en HTML?"
+      options={["<paragraph>", "<p>", "<text>", "<para>"]}
+      correct={1}
+      explanation="La etiqueta <p> es la correcta para crear párrafos en HTML. Es una de las etiquetas más utilizadas."
+      points={10}
+      lessonSlug="html-basics"
+    />
+
+## Buenas Prácticas
+
+1. **Siempre cierra las etiquetas**: `<p>Texto</p>`
+2. **Usa indentación**: Mantén el código organizado
+3. **Nombres descriptivos**: Usa nombres claros para archivos y atributos
+4. **Comentarios**: Usa `<!-- comentario -->` para documentar tu código
+
+## Siguiente Paso
+
+¡Excelente! Has aprendido los fundamentos de HTML. En la siguiente lección aprenderás sobre la estructura semántica de documentos HTML.
+
+<Hint title="💡 Recuerda">
+La práctica hace al maestro. Experimenta con diferentes etiquetas y ve cómo cambia tu página web.
+</Hint>

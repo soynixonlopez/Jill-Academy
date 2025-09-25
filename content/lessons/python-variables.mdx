@@ -1,0 +1,150 @@
+---
+title: "Variables y tipos de datos en Python"
+description: "Aprende sobre variables y tipos de datos en Python"
+duration: "40 min"
+level: "Principiante"
+---
+
+# Variables y Tipos de Datos en Python
+
+En Python, las variables son como cajas donde puedes guardar información. A diferencia de otros lenguajes, no necesitas declarar el tipo de variable - Python lo hace automáticamente.
+
+## ¿Qué son las Variables?
+
+Una variable es un nombre que hace referencia a un valor almacenado en la memoria de la computadora. Es como poner una etiqueta a una caja.
+
+```python
+nombre = "María"
+edad = 25
+altura = 1.65
+```
+
+<Hint title="💡 Concepto Clave">
+En Python, las variables son dinámicas. Puedes cambiar el tipo de dato que contienen en cualquier momento.
+</Hint>
+
+## Tipos de Datos Básicos
+
+### 1. Números Enteros (int)
+```python
+edad = 25
+años = 2024
+temperatura = -5
+```
+
+### 2. Números Decimales (float)
+```python
+precio = 19.99
+pi = 3.14159
+altura = 1.75
+```
+
+### 3. Texto (str)
+```python
+nombre = "Ana"
+mensaje = 'Hola mundo'
+frase = """Este es un texto
+que puede tener múltiples líneas"""
+```
+
+### 4. Valores Lógicos (bool)
+```python
+es_estudiante = True
+tiene_trabajo = False
+```
+
+## Operaciones con Variables
+
+### Operaciones Aritméticas
+```python
+a = 10
+b = 3
+
+suma = a + b        # 13
+resta = a - b       # 7
+multiplicacion = a * b  # 30
+division = a / b    # 3.333...
+division_entera = a // b  # 3
+modulo = a % b      # 1
+potencia = a ** b   # 1000
+```
+
+### Operaciones con Texto
+```python
+nombre = "Juan"
+apellido = "Pérez"
+
+nombre_completo = nombre + " " + apellido  # "Juan Pérez"
+saludo = "Hola " + nombre  # "Hola Juan"
+```
+
+## Ejercicio Práctico
+
+<PyRunner 
+  initialCode={`# Variables y tipos de datos
+nombre = "Tu nombre aquí"
+edad = 20
+altura = 1.70
+es_estudiante = True
+
+# Imprime las variables
+print("Nombre:", nombre)
+print("Edad:", edad)
+print("Altura:", altura)
+print("¿Es estudiante?", es_estudiante)
+
+# Realiza algunas operaciones
+año_nacimiento = 2024 - edad
+print("Año de nacimiento:", año_nacimiento)
+
+# Concatena texto
+mensaje = "Hola, me llamo " + nombre
+print(mensaje)`}
+  title="Practica con Variables"
+  taskDescription="Modifica las variables con tus propios datos (nombre, edad, altura) y ejecuta el código para ver los resultados. Experimenta cambiando los valores y observa cómo se calculan automáticamente el año de nacimiento y el mensaje."
+  difficulty="Fácil"
+  estimatedTime="10-15 min"
+/>
+
+## Conversión de Tipos
+
+A veces necesitas convertir un tipo de dato a otro:
+
+```python
+# Convertir número a texto
+edad = 25
+edad_texto = str(edad)  # "25"
+
+# Convertir texto a número
+precio_texto = "19.99"
+precio = float(precio_texto)  # 19.99
+
+# Convertir a entero
+decimal = 3.7
+entero = int(decimal)  # 3 (trunca, no redondea)
+```
+
+## Pregunta de Repaso
+
+<Quiz 
+  question="¿Cuál es el resultado de la siguiente operación en Python: 10 / 3?"
+  options={["3", "3.333...", "3.0", "Error"]}
+  correct={1}
+  explanation="En Python 3, la división (/) siempre devuelve un número decimal (float), incluso si el resultado es un número entero."
+/>
+
+## Buenas Prácticas
+
+1. **Nombres descriptivos**: `edad` es mejor que `e`
+2. **Usa snake_case**: `mi_variable` en lugar de `miVariable`
+3. **Evita palabras reservadas**: No uses `print`, `if`, `for` como nombres de variables
+4. **Inicializa variables**: Siempre asigna un valor inicial
+
+
+## Siguiente Paso
+
+¡Excelente! Ahora sabes cómo trabajar con variables y tipos de datos en Python. En la siguiente lección aprenderás sobre operadores y expresiones.
+
+<Hint title="💡 Consejo">
+Experimenta con diferentes tipos de datos y operaciones. La mejor manera de aprender programación es practicando.
+</Hint>
